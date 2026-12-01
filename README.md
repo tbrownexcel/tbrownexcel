@@ -16,16 +16,23 @@ IT Support | Desktop Support | Networking | Data Center Operations
 </p>
 
 ---
+## 👋 Introduction
+
+I'm **Thomas**, a Motivated and Adaptable IT Professional and emerging IT Support Specialist with 4+ years of hands-on experience in Computer Hardware, Software Troubleshooting, Networking, and Customer Support. Proven ability to efficiently resolve technical issues and support end users.
+
+My focus is on developing practical IT Support skills, building useful technology projects, sharing knowledge, and helping others develop relevant troubleshooting skills for an increasingly connected world.
+
+---
 
 ## 👨‍💻 About Me
 
-I am a dedicated technical professional with 34 years of experience in aerospace manufacturing, quality assurance, and technical operations, currently transitioning into Information Technology.
+* 🚀 I am a dedicated technical professional with 34 years of experience in aerospace manufacturing, quality assurance, and technical operations, currently transitioning into Information Technology.
 
-I am passionate about troubleshooting technical issues, supporting end users, and maintaining reliable computer and network systems.
+* 💻 I am passionate about troubleshooting technical issues, supporting end users, and maintaining reliable computer and network systems.
 
 Currently building hands-on experience in IT Support, Desktop Support, Active Directory, Windows Server, networking, virtualization, cybersecurity fundamentals, and data center operations.
 
-My aerospace and military background has taught me discipline, attention to detail, accountability, technical problem-solving, and the importance of delivering quality work.
+* 🚀 My aerospace and military background has taught me discipline, attention to detail, accountability, technical problem-solving, and the importance of delivering quality work.
 
 I am committed to continuous learning and applying technical knowledge through practical home labs and real-world IT Support scenarios.
 

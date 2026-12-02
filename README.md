@@ -3,7 +3,7 @@
   <img src="https://raw.githubusercontent.com/tbrownexcel/tbrownexcel/main/TNT%20AL%20Banner_0.png" alt="TNT IT Support Profile Banner" width="100%">
 </p>
 
-<h1 align="center">Welcome! I'm Tbrownexcel</h1>
+<h1 align="center">Welcome! I'm Thomas Brown</h1>
 
 <h3 align="center">
 IT Support | Desktop Support | Networking | Data Center Operations

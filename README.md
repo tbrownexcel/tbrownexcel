@@ -26,11 +26,11 @@ My focus is on developing practical IT Support skills, building useful technolog
 
 ## 👨‍💻 About Me
 
-* 🚀 I am a dedicated technical professional with 34 years of experience in aerospace manufacturing, quality assurance, and technical operations, currently transitioning into Information Technology.
+* 🚀 I am a dedicated technical professional with 34 years of experience in aerospace manufacturing, quality assurance, and technical operations, I'm currently transitioning into Information Technology.
 
 * 💻 I am passionate about troubleshooting technical issues, supporting end users, and maintaining reliable computer and network systems.
 
-Currently building hands-on experience in IT Support, Desktop Support, Active Directory, Windows Server, networking, virtualization, cybersecurity fundamentals, and data center operations.
+My Current skills and experience comes from building hands-on projects in IT Support, Desktop Support, Active Directory, Windows Server, networking, virtualization, cybersecurity fundamentals, and data center operations.
 
 * 🚀 My aerospace and military background has taught me discipline, attention to detail, accountability, technical problem-solving, and the importance of delivering quality work.
 
